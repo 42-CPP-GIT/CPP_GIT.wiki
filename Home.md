@@ -1,6 +1,19 @@
 # Issue 작성하는 방법
-Q. (이슈 제목)
+
+### 제목 형식
+```
+Q. 이슈 제목
+```
+
+### Tag 관련
+
+
+
 (예시)
+
+<img width="1000" alt="Screen Shot 2022-11-09 at 4 23 39 PM" src="https://user-images.githubusercontent.com/60354633/200765148-9be29b75-dce6-4790-9e64-2ae35916709b.png">
+
+
 # Pull Requests 작성하는 방법
 
 ### 제목 형식
