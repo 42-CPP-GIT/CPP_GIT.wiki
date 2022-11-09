@@ -18,7 +18,7 @@ Q. 이슈 제목
 
 : 
 
-* documentation : 내가 이미 해결한 이슈를 문서 형태로 작성하는 경우 라벨 붙이기
-* help wanted : 내가 모르는 이슈를 작성할 때 라벨 붙이기
+* documentation : 해결한 이슈를 문서 형태로 작성할 때
+* help wanted : 모르는 이슈를 도움을 요청할 때
 
 
