@@ -26,3 +26,6 @@
 
 <img width="1000" alt="Screen Shot 2022-11-09 at 4 42 16 PM" src="https://user-images.githubusercontent.com/60354633/200768864-6ac4e3e3-5992-41ad-8d74-bc14d2fe9a47.png">
 : 적어놓은 이슈를 pull request 하면서 적는다. '#'을 입력하고 이슈 번호를 입력하면 자동으로 넣어진다.
+
+이슈번호는 이슈 제목 왼쪽하단에 위치한다.
+<img width="458" alt="Screen Shot 2022-11-09 at 4 45 41 PM" src="https://user-images.githubusercontent.com/60354633/200769281-b456164a-3ef0-41c9-95df-6b410883a627.png">
