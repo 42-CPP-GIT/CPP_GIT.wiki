@@ -21,3 +21,9 @@
 * assignment : 자기 자신 명시
 * Milestone : 현재 pull request하는 과제 명시
 (label은 따로 명시할 필요 없음)
+
+### 내용 작성 관련
+
+<img width="1000" alt="Screen Shot 2022-11-09 at 4 42 16 PM" src="https://user-images.githubusercontent.com/60354633/200768864-6ac4e3e3-5992-41ad-8d74-bc14d2fe9a47.png">
+: 적어놓은 이슈를 pull request 하면서 적는다.
+
