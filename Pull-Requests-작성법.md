@@ -8,6 +8,8 @@
 ```
 [인트라 닉네임] 과제 번호
 ```
+: 위와 같이 간결하게 작성하여 통일한다.
+
 (예시)
 <img width="300" alt="Screen Shot 2022-11-09 at 4 20 45 PM" src="https://user-images.githubusercontent.com/60354633/200764615-b0291c34-4db2-44d7-ae88-7591dbb5456f.png">
 
@@ -18,5 +20,4 @@
 
 * assignment : 자기 자신 명시
 * Milestone : 현재 pull request하는 과제 명시
-
-
+(label은 따로 명시할 필요 없음)
