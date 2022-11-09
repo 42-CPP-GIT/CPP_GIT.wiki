@@ -14,6 +14,9 @@
 
 ### Tag 관련
 
+<img width="300" alt="Screen Shot 2022-11-09 at 4 39 38 PM" src="https://user-images.githubusercontent.com/60354633/200768165-9a0edb0a-d131-4bc0-bcaf-e2e471b5c209.png">
 
+* assignment : 자기 자신 명시
+* Milestone : 현재 pull request하는 과제 명시
 
 
